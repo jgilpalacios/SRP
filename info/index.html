@@ -1924,7 +1924,7 @@
                 mmx64.efi, grubx64.efi y con nuestro grub.cfg modificado apunta a
                 nuestro SRP, de esta forma la parte de grub de SRP ya sería compatible
                 con secure boot, pero todavía nos falta que el linux de SRP esté
-                autorizado. Nos queda renombrar esta carpeta de ubuntu a SRPSecure (por
+                autorizado. Nos queda renombrar esta carpeta de ubuntu(copia) a <b>SRPSecure</b> (por
                 ejemplo).<span style="font-weight: bold;"></span><br>
                 <br>
                 </li>
@@ -1975,9 +1975,9 @@
                 <br>
                 En la carpeta ahora estan los dos archivos MOK que podemos borrar y los
                 tres archivos vmlinuz, realmente solo es necesario vmlinuz, pero
-                podemos dejar los otros dos (vmlinuz.signe y vmlinuz.noSigned), de
+                podemos dejar los otros dos (vmlinuz.signed y vmlinuz.noSigned), de
                 forma que tenemos tanto la version origina como la firmada por si
-                fueran útiles en el futuro.</li>
+                fueran útiles en el futuro.<br/></li>
                 <li>Con esto ya tendríamos configurado SRP para usar con secure boot
                 activo, con solo utilizar la entrada SRPSecure, esta opción tambien
                 funcionará para arrancar SRP si desactivamos Secure Boot. Si queremos
@@ -2043,7 +2043,7 @@
                 <span style="font-weight: bold;">efibootmgr</span><br>
                 <br>
                 Podemos guardar este archivo en herramientas con el nombre:
-                PonerPrimeraLaEntradaSRPSecureEnEFI.sh de forma que sería el que
+                <b>PonerPrimeraLaEntradaSRPSecureEnEFI.sh</b> de forma que sería el que
                 utilizariamos cuendo hubiera dejado de ser la primera.</li>
                 </ol>
                 <div style="text-align: justify;">
@@ -2075,6 +2075,7 @@
                 <iframe src="https://mediateca.educa.madrid.org/video/dua8vbem97ksrvin/fs" width="420" height="315" frameborder="0" scrolling="no" style="border:0;overflow:hidden" allowfullscreen></iframe>
                 </div>
                 <hr style="margin-left: 0px; margin-right: 0px;">
+                <h3 style="text-align: center;"><span style="font-weight: bold;">HERRAMIENTAS PARA GESTIONAR CLAVES MOK  IMPORTADAS EN  SECURE BOOT</span></h3>
                 <div style="text-align: justify;">En este proceso se han importado
                 claves propias en el sistema secure
                 boot, para consultar que claves están presentes se puede ejecutar:<br>
