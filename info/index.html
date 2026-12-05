@@ -72,6 +72,7 @@
             <button>Opciones especiales</button>
             <button>Actualizar un SO por clonado</button>
             <button>Pérdida del menú de inicio de SRP</button>
+            <button>SRP con Secure Boot</button>
         </div>
 
         <div class="tab-content">
@@ -1564,6 +1565,582 @@
                         </ol>
                     </ol>
                 </ol>
+            </div>
+            <div class="tab-page" style="text-align: justify;" id="CSRP con Secure Boot">
+                <big><big><big><big>SRP y Secure boot</big></big></big></big><br>
+                <div style="text-align: justify;">
+                <br style="font-weight: bold;">
+                <strong class="rQesXe MPyX" data-sfc-cp="" jsaction=""
+                jscontroller="tP2kf#s32ZS" data-sfc-root="c" jsuid="XHq19e_2y"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 16px; font-weight: 700;"><span
+                data-subtree="aimfl,mfl"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 16px;">Secure
+                Boot</span></strong> (arranque seguro) <mark jsuid="XHq19e_30"
+                class="b6AQX" jsaction="click:&amp;XHq19e_30|ZUljYd;"
+                data-wiz-attrbind="class=XHq19e_30/cFwyDc" jscontroller="l6hPId#Mt0KKb"
+                data-sfc-root="c"
+                data-ved="2ahUKEwjPqbPDnpyYAxVynP0HHYGEPd4QuJAPegYIAggJEAM"
+                style="border-bottom: 0px none rgb(22, 23, 26); margin: 0px; font-family: Google Sans,sans-serif; font-size: 16px; font-weight: 500;">es
+                una función de seguridad del firmware UEFI que garantiza que tu PC solo
+                cargue software de arranque y controladores con una firma digital
+                válida y de confianza</mark>.
+                Su objetivo es bloquear amenazas de bajo nivel, como <em class="zhvwWe"
+                data-sfc-cp="" jsaction="" jscontroller="LFsGHb#ycPkjf"
+                data-sfc-root="c" jsuid="XHq19e_33"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 16px; font-weight: 400;">bootkits</em>
+                o <em class="zhvwWe" data-sfc-cp="" jsaction=""
+                jscontroller="LFsGHb#ycPkjf" data-sfc-root="c" jsuid="XHq19e_34"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 16px; font-weight: 400;">rootkits</em>,
+                antes de que se inicie el sistema operativo.<br>
+                <span class="iNqyIf" data-sfc-cp="" jsaction=""
+                jscontroller="KdQfFc#d5Qebf" data-sfc-root="c" jsuid="XHq19e_3y"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 16px; font-weight: 400;"><strong
+                class="rQesXe MPyX" data-sfc-cp="" jsaction=""
+                jscontroller="tP2kf#s32ZS" data-sfc-root="c" jsuid="XHq19e_3z"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 16px; font-weight: 700;"></strong>Durante
+                el arranque, el firmware compara la firma digital de cada componente
+                (controladores, cargadores de arranque y sistema operativo) con las
+                claves almacenadas en la placa base</span>.<br>
+                Las firmas se generan con claves. Para que el sistema funcione, las
+                claves se dividen en una jerarquía de cuatro niveles almacenados en el
+                firmware UEFI:<span> </span><br>
+                <span>
+                </span></div>
+                <table style="text-align: left; margin-left: 0px; margin-right: 0px;"
+                class="nOQsj" data-processed="true">
+                <tbody data-processed="true">
+                <tr class="l2uqvb"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                data-visible="1" data-sfc-cp="" jsaction=""
+                jscontroller="zVAPJb#QvDBvf" data-sfc-root="c" jsuid="n4DDgf_1c"
+                data-ved="2ahUKEwiJiPu8n5yYAxVBe7AFHa2FCjUQw4oVegYIAggREAE"
+                data-complete="true" data-processed="true">
+                <th class="BSFG4e"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="qmn2r#iLQbnd" data-sfc-root="c" jsuid="n4DDgf_1d"
+                data-complete="true" data-processed="true">Tipo de clave / base</th>
+                <th class="BSFG4e"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="qmn2r#iLQbnd" data-sfc-root="c" jsuid="n4DDgf_1e"
+                data-complete="true" data-processed="true">Quién la proporciona</th>
+                <th class="BSFG4e"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="qmn2r#iLQbnd" data-sfc-root="c" jsuid="n4DDgf_1f"
+                data-complete="true" data-processed="true">Función principal</th>
+                <!--TgQPHd|||[]--></tr>
+                <tr class="l2uqvb"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                data-visible="1" data-sfc-cp="" jsaction=""
+                jscontroller="zVAPJb#QvDBvf" data-sfc-root="c" jsuid="n4DDgf_1g"
+                data-ved="2ahUKEwiJiPu8n5yYAxVBe7AFHa2FCjUQw4oVegYIAggREAI"
+                data-complete="true" data-processed="true">
+                <td class="Vk1lqb"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_1h"
+                data-complete="true" data-processed="true"><strong class="rQesXe MPyX"
+                data-sfc-cp="" jsaction="" jscontroller="tP2kf#s32ZS" data-sfc-root="c"
+                jsuid="n4DDgf_1i" data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">PK</strong>
+                (<em class="zhvwWe" data-sfc-cp="" jsaction=""
+                jscontroller="LFsGHb#ycPkjf" data-sfc-root="c" jsuid="n4DDgf_1j"
+                data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;">Platform
+                Key</em>)</td>
+                <td class="Vk1lqb"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_1k"
+                data-complete="true" data-processed="true"><strong class="rQesXe MPyX"
+                data-sfc-cp="" jsaction="" jscontroller="tP2kf#s32ZS" data-sfc-root="c"
+                jsuid="n4DDgf_1l" data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">Fabricante
+                del equipo o placa base</strong> (Dell, HP, ASUS,
+                Lenovo, etc.)</td>
+                <td class="Vk1lqb"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_1m"
+                data-complete="true" data-processed="true">Es la clave maestra de la
+                placa base. Establece la relación de confianza entre el hardware y su
+                propietario.</td>
+                <!--TgQPHd|||[]--></tr>
+                <tr class="l2uqvb"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                data-visible="1" data-sfc-cp="" jsaction=""
+                jscontroller="zVAPJb#QvDBvf" data-sfc-root="c" jsuid="n4DDgf_1n"
+                data-ved="2ahUKEwiJiPu8n5yYAxVBe7AFHa2FCjUQw4oVegYIAggREAM"
+                data-complete="true" data-processed="true">
+                <td class="Vk1lqb"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_1o"
+                data-complete="true" data-processed="true"><strong class="rQesXe MPyX"
+                data-sfc-cp="" jsaction="" jscontroller="tP2kf#s32ZS" data-sfc-root="c"
+                jsuid="n4DDgf_1p" data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">KEK</strong>
+                (<em class="zhvwWe" data-sfc-cp="" jsaction=""
+                jscontroller="LFsGHb#ycPkjf" data-sfc-root="c" jsuid="n4DDgf_1q"
+                data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;">Key
+                Exchange Key</em>)</td>
+                <td class="Vk1lqb"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_1r"
+                data-complete="true" data-processed="true"><strong class="rQesXe MPyX"
+                data-sfc-cp="" jsaction="" jscontroller="tP2kf#s32ZS" data-sfc-root="c"
+                jsuid="n4DDgf_1s" data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">Microsoft</strong>
+                y el <strong class="rQesXe MPyX" data-sfc-cp="" jsaction=""
+                jscontroller="tP2kf#s32ZS" data-sfc-root="c" jsuid="n4DDgf_1t"
+                data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">fabricante
+                del equipo</strong></td>
+                <td class="Vk1lqb"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_1u"
+                data-complete="true" data-processed="true"
+                aria-owns="action-menu-parent-container">Permite actualizar de forma
+                segura las listas de software permitido y bloqueado.</td>
+                </tr>
+                <tr>
+                <td class="Vk1lqb"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_1w"
+                data-complete="true" data-processed="true"><strong class="rQesXe MPyX"
+                data-sfc-cp="" jsaction="" jscontroller="tP2kf#s32ZS" data-sfc-root="c"
+                jsuid="n4DDgf_1x" data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">DB</strong>
+                (<em class="zhvwWe" data-sfc-cp="" jsaction=""
+                jscontroller="LFsGHb#ycPkjf" data-sfc-root="c" jsuid="n4DDgf_1y"
+                data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;">Signature
+                Database</em>)</td>
+                <td class="Vk1lqb"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_1z"
+                data-complete="true" data-processed="true"><strong class="rQesXe MPyX"
+                data-sfc-cp="" jsaction="" jscontroller="tP2kf#s32ZS" data-sfc-root="c"
+                jsuid="n4DDgf_20" data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">Microsoft</strong>
+                (y otros proveedores autorizados)</td>
+                <td class="Vk1lqb"
+                style="border-bottom: 1px solid rgb(220, 223, 229); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_21"
+                data-complete="true" data-processed="true"
+                aria-owns="action-menu-parent-container">Lista blanca con los
+                certificados públicos de los sistemas operativos, cargadores de
+                arranque y controladores de confianza.</td>
+                </tr>
+                <tr>
+                <td style="vertical-align: top;"> <strong class="rQesXe MPyX"
+                data-sfc-cp="" jsaction="" jscontroller="tP2kf#s32ZS" data-sfc-root="c"
+                jsuid="n4DDgf_24" data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">DBX</strong>
+                (<em class="zhvwWe" data-sfc-cp="" jsaction=""
+                jscontroller="LFsGHb#ycPkjf" data-sfc-root="c" jsuid="n4DDgf_25"
+                data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;">Forbidden
+                Signatures Database</em>)</td>
+                <td class="Vk1lqb"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_26"
+                data-complete="true" data-processed="true"><strong class="rQesXe MPyX"
+                data-sfc-cp="" jsaction="" jscontroller="tP2kf#s32ZS" data-sfc-root="c"
+                jsuid="n4DDgf_27" data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">Microsoft</strong>
+                y el <strong class="rQesXe MPyX" data-sfc-cp="" jsaction=""
+                jscontroller="tP2kf#s32ZS" data-sfc-root="c" jsuid="n4DDgf_28"
+                data-complete="true" data-processed="true"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 700;">Foro
+                UEFI</strong></td>
+                <td class="Vk1lqb"
+                style="border-bottom: 0px none rgb(10, 10, 10); margin: 0px; font-family: Google Sans,sans-serif; font-size: 14px; font-weight: 400;"
+                colspan="undefined" data-sfc-cp="" jsaction=""
+                jscontroller="v76eI#SQTCXd" data-sfc-root="c" jsuid="n4DDgf_29"
+                data-complete="true" data-processed="true"
+                aria-owns="action-menu-parent-container">Lista negra que revoca y
+                bloquea firmas o archivos comprometidos por vulnerabilidades.</td>
+                </tr>
+                </tbody>
+                </table>
+                <div style="text-align: justify;">
+                <br>
+                Detalles importantes sobre el origen de las claves:<br>
+                <br>
+                </div>
+                <ul style="text-align: justify;">
+                <li><span style="font-weight: bold;">El papel de Microsoft</span>: La
+                mayoría de los fabricantes preinstalan las <span
+                style="font-weight: bold;">claves públicas de Microsoft</span>
+                en la placa base de fábrica. Microsoft actúa además como entidad
+                certificadora para firmar cargadores de arranque de terceros (como el
+                shim de Linux) y controladores de hardware de otros fabricantes.</li>
+                <li><span style="font-weight: bold;">El papel del fabricante (OEM)</span>:
+                Es quien integra las claves iniciales en la memoria de la placa base
+                antes de vender el equipo y quien distribuye actualizaciones de
+                BIOS/UEFI cuando hay que renovar certificados caducados.</li>
+                <li><span style="font-weight: bold;">Claves personalizadas (MOK /
+                propias)</span>:
+                En entornos empresariales o en distribuciones de Linux avanzadas, el
+                administrador o usuario puede borrar las claves de fábrica e instalar
+                sus propias claves (conocidas como Machine Owner Keys o MOK) para
+                firmar su propio kernel o controladores.<br>
+                </li>
+                </ul>
+                <div style="text-align: justify;">
+                <span style="font-weight: bold;"></span></div>
+                <hr
+                style="width: 100%; height: 2px; margin-left: 0px; margin-right: 0px;">
+                <div style="text-align: justify;"><span style="font-weight: bold;">SRP</span>
+                utiliza SystemRescue que está basado actualmente en Arch Linux&nbsp; y <span
+                style="font-weight: bold;">no soporta Secure Boot</span> de forma
+                nativa.<br>
+                <span style="font-weight: bold;">Ubuntu </span>y distribuciones que
+                derivan de Ubuntu como <span style="font-weight: bold;">Xubuntu</span>
+                actualmente <span style="font-weight: bold;"><span
+                style="text-decoration: underline;">sí</span> soporta Secure Boot</span>.
+                No obstante aunque <span style="font-weight: bold;">MAX</span> deriva
+                de Ubuntu <span style="font-weight: bold;"><span
+                style="text-decoration: underline;">no</span> soporta Secure Boot</span>.<br>
+                <br>
+                Es decir&nbsp; que en caso de utilizar SRP junto con Windows y MAX lo
+                más práctico es desactivar en los equipos Secure Boot y perder la capa
+                de seguridad adicional que aporta.<br>
+                No obstante si en lugar de instalar MAX en los equipos se quiere
+                instalar otra distribución de Ubuntu compatible con Secure boot parece
+                interesante intentar modificar SRP para que pueda funcionar con Secure
+                Boot de forma que entonces el equipo se pueda dejar con el secure boot
+                activado de forma permanente.<br>
+                Para utilizar sofware no firmado con Secure Boot en nuestros equipos no
+                queda otro remedio que utilizar claves personalizadas MOK y con las que
+                firmaremos el sofware y que registraremos en el entorno de SecureBoot
+                de nuestro equipo, de esta manera al comprobar que el sofware está
+                firmado con claves que tiene registrada nos permitirá utilizarlas. <br>
+                A continuación se describe el procedimiento que podemos seguir para que
+                transformar el SRP de nuestros equipos para que pueda arrancar con
+                Secure Boot activado.<br>
+                <big style="font-weight: bold;"><big><br>
+                </big></big>
+                <div style="text-align: center;"><big style="font-weight: bold;"><big>SRP
+                CON SECURE BOOT ACTIVO</big></big><br>
+                </div>
+                </div>
+                <ol style="text-align: justify;">
+                <li>haremos una instalación con Secure Boot desactivado, arranque
+                dual&nbsp; Windows y un Ubuntu o derivado que pueda funcionar con
+                secure boot (caso de que la distribución no pudiera funcionar con
+                Secure Boot como MAX no tiene sentido llevar a cabo este proceso).<span
+                style="font-weight: bold;"></span><br>
+                <br>
+                </li>
+                <li>Arrancando Ubuntu en modo secure boot, crearemos la clave MOK que
+                usaremos para
+                firmar los archivos necesarios, deberemos guardar dichos archivos de la
+                clave en un pendrive o similar para usarlos en todos los equipos que
+                precisemos (de esta manera solo la generaremos en el primer equipo y
+                usaremos en los demás). Para generar tus propias claves necesitarás
+                herramientas como openssl, efitools y sbsigntools si no estuvieran
+                instaladas se instalarían con:<br>
+                <br>
+                <span style="font-weight: bold;">sudo apt-get install openssl,
+                efitools y sbsigntools</span><br>
+                <br>
+                Para generar las claves se abre una terminal en el escritorio y se
+                ejecutan estas dos órdenes:<br>
+                <br>
+                <span style="font-weight: bold;">openssl req -new -x509 -newkey
+                rsa:2048 -subj "/CN=Mi Clave Secure
+                Boot/" -keyout MOK.key -out MOK.crt -nodes -days 3650 -sha256</span><br
+                style="font-weight: bold;">
+                <span style="font-weight: bold;">openssl x509 -in MOK.crt -out
+                MOK.der -outform DER</span><br>
+                <br>
+                Tras ejecutar estas dos órdenes se obtienen los tres archivos:
+                MOK.priv, MOK.pem y MOK.der con CN:"Mi Clave Secure Boot" que contienen
+                las claves para las firmas que precisemos, el CN nos sirve para poder
+                distinguirla de otras claves que tenga el sistema secure boot. Estos
+                tres archivos se deben guardar en un pendrive<span
+                style="font-weight: bold;">.</span><br>
+                <br>
+                </li>
+                <li>Importamos a Secure Boot la clave que hemos creado en el equipo
+                que se precise mediante la orden:<br>
+                <br>
+                <span style="font-weight: bold;">sudo mokutil --import
+                /ruta/a/mi_clave.der</span><br>
+                <br>
+                Ademas de que la contraseña de administrador (por sudo) se <span
+                style="font-weight: bold;">pedirá
+                crear una <span style="text-decoration: underline;">contraseña temporal</span></span><span
+                style="text-decoration: underline;"> </span>que conviene anotar (no
+                tiene por que ser
+                la del administrador del equipo). <span style="font-weight: bold;">Guárdala
+                pues <span style="text-decoration: underline;">se pedirá al reiniciar</span>
+                para confirmar la importación de la clave</span> en el sistema de
+                secure boot.<span style="font-weight: bold;"></span><br>
+                <br>
+                </li>
+                <li>En
+                la carpeta <span style="font-weight: bold;">/mnt </span>crearemos
+                tres carpetas EFI, SRP y SRPBACKUP y
+                montaremos las particiones EFI, SRP y SRPBACKUP en dichas carpetas.<span
+                style="font-weight: bold;"></span><br style="font-weight: bold;">
+                <span style="font-weight: bold;"></span>Haremos una copia de la
+                carpeta de arranque de Ubuntu en la
+                partición efi, (/EFI/ubuntu) a /EFI/ubuntu(copia).<br
+                style="font-weight: bold;">
+                <br>
+                &nbsp;Modificaremos el archivo<span style="font-weight: bold;">
+                grub.cfg </span>para que apunte a
+                muestro menú principal de la particion <span style="font-weight: bold;">SRPBACKUP
+                /srp/menus/menuprincipal.cfg</span><br>
+                <br style="font-weight: bold;">
+                <span style="font-weight: bold;">search --no-floppy --fs-uuid
+                --set=root </span><span style="font-style: italic;">&lt;&lt;UUID DE
+                PARTICION
+                SRPBACKUP&gt;&gt;</span><br style="font-weight: bold;">
+                <span style="font-weight: bold;">loadfont unicode</span><br
+                style="font-weight: bold;">
+                <span style="font-weight: bold;">configfile
+                /srp/menus/menuprincipal.cfg</span><br style="font-weight: bold;">
+                <br>
+                Para obtener el &lt;&lt;UUID DE PARTICION SRPBACKUP&gt;&gt; en una
+                terminal ejecutamos el comando:<br>
+                <br>
+                <span style="font-weight: bold;">sudo blkid</span><br>
+                <br>
+                Esta carpeta contiene firmados (por venir de un ubuntu compatible con
+                secureboot ) para secure boot los tres archivos: shimx64.efi,
+                mmx64.efi, grubx64.efi y con nuestro grub.cfg modificado apunta a
+                nuestro SRP, de esta forma la parte de grub de SRP ya sería compatible
+                con secure boot, pero todavía nos falta que el linux de SRP esté
+                autorizado. Nos queda renombrar esta carpeta de ubuntu a SRPSecure (por
+                ejemplo).<span style="font-weight: bold;"></span><br>
+                <br>
+                </li>
+                <li>En el firmware de UEFI deberemos crear una nueva entrada que
+                podemos llamar SRPSecure para que arranque SRP por esta vía. para
+                acceder en modo secure boot el archivo de entrada no es grubx64.efi
+                sino shimx64.efi, por lo que (podemos consultar la orden
+                CreaEntradaSRPPostClonado.sh) deberémos crear una opcion de arranque
+                que apunte a dicho archivo de la carpeta <span
+                style="font-weight: bold;">SRPSecure</span> (y poniendo como <span
+                style="font-weight: bold;">nombre de la entrada SRPSecure</span> para
+                distinguirla de la entrada SRP):<br>
+                <br>
+                <span style="font-weight: bold;">sudo efibootmgr --create --disk
+                /dev/sda --part 1 --label "SRPSecure"
+                --loader '\EFI\SRPSecure\shimx64.efi</span><span
+                style="font-weight: bold;"></span><br>
+                <br>
+                Como se ha dicho para esta orden podemos guiarnos de
+                CreaEntradaSRPPostClonado.sh, pero cambiando la carpeta \EFI\SRP por
+                \EFI\SRPSecure y el archivo grubx64.efi&nbsp; por shimx64.efi&nbsp; ya
+                que con secure boot la entrada se debe hacer por shimx64.efi&nbsp; (que
+                está firmado y redirige a grubx64.efi ). La nueva orden se puede
+                guardar en la carpeta /herramientas/clonado con el nombre CreaEntrada<span
+                style="font-weight: bold;">SRPSecure</span>PostClonado.sh por si en el
+                futuro fuera necesaria.<br>
+                <br>
+                </li>
+                <li>Ya tenemos la entrada SRPSecure, y tenemos configurada para
+                secure boot la parte de grub, pero nos falta todavía configurar el
+                linux de SRP para secure boot, eso lo vamos a hacer firmando el kernel
+                con nuestra clave, para ello debemos ir a la partición SRP una vez en
+                ella en la carpeta /sysresccd/boot/x86_64 se encuentra el archivo
+                vmlinuz, que es el que hay que firmar. Le cambiamos el nombre a
+                vmlinuz.noSigned que será el achivo original no firmado, copiamos a
+                esta carpeta los archivos de nuestra clave MOK.pem y MOK.priv, y
+                ejecutamos la orden:<br>
+                <br>
+                <span style="font-weight: bold;">sbsign --key MOK.key --cert
+                MOK.crt --output vmlinuz.signed
+                vmlinuz.noSigned</span><br>
+                <br>
+                Veremos que aparece el kernel firmado: vmlinuz.signed, queda dejar el
+                kernel accesible por lo que copiamos el firmado al nombre original:<br>
+                <br>
+                <span style="font-weight: bold;">cp&nbsp; vmlinuz.signed&nbsp;
+                vmlinuz:</span><br>
+                <br>
+                En la carpeta ahora estan los dos archivos MOK que podemos borrar y los
+                tres archivos vmlinuz, realmente solo es necesario vmlinuz, pero
+                podemos dejar los otros dos (vmlinuz.signe y vmlinuz.noSigned), de
+                forma que tenemos tanto la version origina como la firmada por si
+                fueran útiles en el futuro.</li>
+                <li>Con esto ya tendríamos configurado SRP para usar con secure boot
+                activo, con solo utilizar la entrada SRPSecure, esta opción tambien
+                funcionará para arrancar SRP si desactivamos Secure Boot. Si queremos
+                poner esta opción com primera opción podemos incluso modificar el
+                archivo de herramientas: <span style="font-weight: bold;">PonerPrimeraLaEntradaSRPenEFI.sh</span>,
+                cambiando la
+                busqueda de la cadena " <span style="font-weight: bold;">SRP</span>"
+                por " <span style="font-weight: bold;">SRPSecure</span>", el archivo
+                modificado
+                quedaría:<br>
+                <br>
+                <span style="font-weight: bold;">#!/bin/bash</span><br
+                style="font-weight: bold;">
+                <br style="font-weight: bold;">
+                <span style="font-weight: bold;"># Ponemos en primer lugar del
+                orden de arranque con el comando
+                efibootmgr el arranque con SRPSecure. </span><br
+                style="font-weight: bold;">
+                <br style="font-weight: bold;">
+                <span style="font-weight: bold;"># Obtener el número de la nueva
+                entrada cuyo nombre comienza por SRP
+                creada, eliminando el asterisco</span><br style="font-weight: bold;">
+                <span style="font-weight: bold;">NEW_ENTRY=$(efibootmgr | grep -E
+                "^Boot[0-9A-Fa-f]{4}\* SRPSecure" |
+                awk '{print $1}' | sed -E 's/^Boot([0-9A-Fa-f]{4})\*/\1/')</span><br
+                style="font-weight: bold;">
+                <br style="font-weight: bold;">
+                <span style="font-weight: bold;">if [ -z "$NEW_ENTRY" ]; then</span><br
+                style="font-weight: bold;">
+                <span style="font-weight: bold;">&nbsp;&nbsp;&nbsp; echo "No se
+                encontró una entrada que contenga '
+                SRPSecure'"</span><br style="font-weight: bold;">
+                <span style="font-weight: bold;">&nbsp;&nbsp;&nbsp; exit 1</span><br
+                style="font-weight: bold;">
+                <span style="font-weight: bold;">fi</span><br
+                style="font-weight: bold;">
+                <br style="font-weight: bold;">
+                <span style="font-weight: bold;"># Obtener las entradas actuales de
+                arranque, eliminando posibles
+                asteriscos</span><br style="font-weight: bold;">
+                <span style="font-weight: bold;">EXISTING_ENTRIES=$(efibootmgr |
+                grep -E '^Boot[0-9A-Fa-f]{4}' | sed -E
+                's/^Boot([0-9A-Fa-f]{4})\*.*/\1/')</span><br style="font-weight: bold;">
+                <br style="font-weight: bold;">
+                <span style="font-weight: bold;"># Crear una nueva lista de orden
+                de arranque, eliminando duplicados</span><br style="font-weight: bold;">
+                <span style="font-weight: bold;">ORDER="$NEW_ENTRY,$(echo
+                "$EXISTING_ENTRIES" | tr ' ' '\n' | grep -v
+                "^$NEW_ENTRY$" | tr '\n' ',' | sed 's/,$//')"</span><br
+                style="font-weight: bold;">
+                <br style="font-weight: bold;">
+                <span style="font-weight: bold;"># Cambiar el orden de arranque</span><br
+                style="font-weight: bold;">
+                <span style="font-weight: bold;">echo "Estableciendo nuevo orden de
+                arranque: $ORDER"</span><br style="font-weight: bold;">
+                <span style="font-weight: bold;">sudo efibootmgr -o $ORDER</span><br
+                style="font-weight: bold;">
+                <br style="font-weight: bold;">
+                <span style="font-weight: bold;"># Ver el nuevo orden de arranque</span><br
+                style="font-weight: bold;">
+                <span style="font-weight: bold;">echo "Nuevo orden de arranque:"</span><br
+                style="font-weight: bold;">
+                <span style="font-weight: bold;">efibootmgr</span><br>
+                <br>
+                Podemos guardar este archivo en herramientas con el nombre:
+                PonerPrimeraLaEntradaSRPSecureEnEFI.sh de forma que sería el que
+                utilizariamos cuendo hubiera dejado de ser la primera.</li>
+                </ol>
+                <div style="text-align: justify;">
+                <br>
+                Con esto habríamos finalizado el proceso, y solo queda reiniciar el
+                equipo, al arrancar nos pedirá que confirmemos la importación de la
+                clave en una serie de pantallas para lo que deberemos utilizar la clave
+                que hemos creado en el paso 3 y que deberemos recordar para que se nos
+                simplifiquen los pasos en los demas equipos.<br>
+                Una vez hecho esto en el primer equipo y comprobado que funciona, para
+                simplificar los pasos en la implantación en los demás, en el pendrive
+                deberemos copiar:<br>
+                </div>
+                <ul style="text-align: justify;">
+                <li>Los tres archivos MOK junto con la clave que creamos (puede
+                ponerse en un archivo de texto y memorizarla cuando se vaya a utilizar)</li>
+                <li>la carpeta SRPSecure</li>
+                <li>el archivo vmlinuz.signed</li>
+                <li>el archivo PonerPrimeraLaEntradaSRPSecureEnEFI.sh</li>
+                </ul>
+                <div style="text-align: justify;">
+                De forma que copiando la carpeta SRPSecure ya configurada, el archivo
+                vmlinuz.signed a sus sitios correspondientes y ejecutando los pasos 3,
+                5 y 7, en cada equipo clon del primero ya nos quedará configurado para
+                SRP con secure boot.<br>
+                <br>
+                En el siguiente video se puede ver el proceso completo.<br>
+                <br>
+                <iframe src="https://mediateca.educa.madrid.org/video/dua8vbem97ksrvin/fs" width="420" height="315" frameborder="0" scrolling="no" style="border:0;overflow:hidden" allowfullscreen></iframe>
+                </div>
+                <hr style="margin-left: 0px; margin-right: 0px;">
+                <div style="text-align: justify;">En este proceso se han importado
+                claves propias en el sistema secure
+                boot, para consultar que claves están presentes se puede ejecutar:<br>
+                <br>
+                <span style="font-weight: bold;">sudo mokutil --list-enrolled
+                --short&nbsp;&nbsp; </span><br>
+                <br>
+                o este otro:<br>
+                <br>
+                <span style="font-weight: bold;">sudo mokutil --list-enrolled | grep -E
+                '^\[key|CN='&nbsp;&nbsp; </span><br>
+                <br>
+                Si queremos ver las claves con el nombre que se crearon (CN), si
+                queremos ver toda la información de la clave la orden es:<br>
+                <br>
+                <span style="font-weight: bold;">sudo mokutil --list-enrolled </span><br>
+                <br>
+                </div>
+                <hr style="margin-left: 0px; margin-right: 0px;">
+                <div style="text-align: justify;">Para eliminar alguna de las claves se
+                deben seguir los siguientes pasos:<br>
+                <br>
+                </div>
+                <ol style="text-align: justify;">
+                <li>Exportar las claves inscritas::<br>
+                <br>
+                <span style="font-weight: bold;">sudo mokutil --export&nbsp;&nbsp; </span><br>
+                <span style="font-weight: bold;"></span><br>
+                Esto crea archivos MOK-0001.der, MOK-0002.der, etc. en el directorio
+                actual, numerados en el mismo orden que muestra mokutil --list-enrolled
+                | grep -E '^\[key|CN=' . <br>
+                </li>
+                <li>Identificar la clave a eliminar (imaginamos que fuese la 0001):<br>
+                <br>
+                <span style="font-weight: bold;">openssl x509 -in MOK-0001.der
+                -inform DER -noout -text | grep -E '^\[key|CN=' </span><br>
+                <br>
+                Comprueba el Subject: CN=... para confirmar que es la correcta.</li>
+                <li>Marcar para eliminación (suponiendo que fuese la 0001):<br>
+                <br>
+                <span style="font-weight: bold;">sudo mokutil --delete MOK-0001.der</span><br>
+                <br>
+                Se te pedirá definir una contraseña de un solo uso. Puedes eliminar
+                varias a la vez (suponiendo que fueran la 0001 y 0003):<br>
+                <br>
+                <span style="font-weight: bold;">sudo mokutil --delete MOK-0001.der
+                MOK-0003.der</span><br>
+                <br>
+                <span style="font-weight: bold;"></span></li>
+                <li>Reiniciar y confirmar en MokManager :<br>
+                <br>
+                <span style="font-weight: bold;">sudo reboot</span><br>
+                <br>
+                <span style="font-weight: bold;"></span></li>
+                </ol>
+                <div style="text-align: justify;">
+                Al arrancar saldran pantallas que pediran confirmación y la
+                contraseña de un solo uso que creamos al marcar el proceso será:&nbsp;
+                aparecerá la pantalla azul de Perform MOK management → selecciona
+                Delete MOK → Continue → Yes → introduce la contraseña. ⁠<br>
+                </div>
+                <br>
+                En el video siguiente se muestra como consultar las claves MOK y como
+                podríamos borrar una de ellas.<br>
+                <br>
+                <iframe src="https://mediateca.educa.madrid.org/video/8vx62dmpwgt5sruz/fs" width="420" height="315" frameborder="0" scrolling="no" style="border:0;overflow:hidden" allowfullscreen></iframe>
             </div>
         </div>
     </div>
